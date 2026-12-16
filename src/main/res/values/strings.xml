@@ -1,0 +1,4 @@
+<resources>
+    <string name="service_name">Relay • *99# assistant</string>
+    <string name="service_description">After you start a transfer in Relay, this service reads supported English phone menus, selects Send Money and your chosen UPI ID or mobile number method, submits the reviewed details and skips optional remarks when offered. You verify the recipient and authorise the payment yourself. Disable here at any time.</string>
+</resources>
