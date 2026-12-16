@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <title>Relay · Offline UPI QR scanner for Android</title>
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#0b1216"/><stop offset="1" stop-color="#113931"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.6" fill="#7cffd0" opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="260" rx="28" fill="url(#bg)"/>
+  <rect x="720" width="456" height="260" fill="url(#dots)"/>
+  <g transform="translate(61 64) scale(2.75)">
+    <rect width="48" height="48" rx="10" fill="#7cffd0"/>
+    <path fill="#0b1216" d="M10 13H18L26 24 18 35H10L18 24Z M23 13H31L39 24 31 35H23L31 24Z"/>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="232" y="136" fill="#fbfffe" font-size="96" font-weight="700" letter-spacing="-4">Relay</text>
+    <text x="237" y="192" fill="#bcdbd4" font-size="31">Offline UPI QR scanner for Android</text>
+  </g>
+  <g transform="translate(936 130)">
+    <rect x="-151" y="-76" width="302" height="152" rx="20" fill="#102724"/>
+    <path d="M-113 -76h-38v38M113 -76h38v38M-113 76h-38v-38M113 76h38v-38" fill="none" stroke-width="6" stroke-linecap="round" stroke="#7cffd0"/>
+    <text y="26" font-family="monospace" font-size="80" font-weight="bold" text-anchor="middle" fill="#7cffd0">*99#</text>
+  </g>
+</svg>

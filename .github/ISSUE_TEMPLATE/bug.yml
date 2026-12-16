@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a reproducible issue using fictional data
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Keep financial data, QR images and device logs private. For vulnerabilities, use [private reporting](https://github.com/theankitverse/relay/security/advisories/new)."
+  - type: input
+    id: versions
+    attributes:
+      label: Relay version, Android version and phone model
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce with fictional data
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
